@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="SKYCAST logo">
+  <defs>
+    <linearGradient id="skySun" x1="18" y1="10" x2="42" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="skyCloud" x1="14" y1="26" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#93C5FD"/>
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bgGrad)"/>
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="15.25" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+  <circle cx="38" cy="24" r="10.5" fill="url(#skySun)"/>
+  <path d="M22.5 47H43.5C47.642 47 51 43.642 51 39.5C51 35.631 48.07 32.446 44.307 32.044C43.133 26.866 38.504 23 32.97 23C26.743 23 21.662 27.916 21.392 34.081C17.246 34.614 14.04 38.151 14.04 42.44C14.04 44.958 16.082 47 18.6 47H22.5Z" fill="url(#skyCloud)"/>
+  <path d="M18 52.5C23 50.8 41 50.8 46 52.5" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.75"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="shSun" x1="34" y1="8" x2="54" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="shCloud" x1="10" y1="20" x2="48" y2="41" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+  </defs>
+  <circle cx="43" cy="20" r="9.5" fill="url(#shSun)"/>
+  <path d="M16.5 40H43.5C47.642 40 51 36.642 51 32.5C51 28.565 47.969 25.337 44.115 25.025C42.815 19.838 38.123 16 32.53 16C26.25 16 21.112 20.88 20.659 27.043C16.678 27.565 13.6 30.969 13.6 35.09C13.6 37.802 15.798 40 18.51 40H16.5Z" fill="url(#shCloud)"/>
+  <g stroke="#38BDF8" stroke-width="2.9" stroke-linecap="round">
+    <line x1="21" y1="45" x2="18.5" y2="52"/>
+    <line x1="31" y1="46" x2="28" y2="56"/>
+    <line x1="41" y1="45" x2="38.5" y2="52"/>
+  </g>
+</svg>

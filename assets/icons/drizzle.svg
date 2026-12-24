@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="drzCloud" x1="12" y1="14" x2="50" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+  </defs>
+  <path d="M17.5 40H45.5C49.642 40 53 36.642 53 32.5C53 28.565 49.969 25.337 46.115 25.025C44.815 19.838 40.123 16 34.53 16C28.25 16 23.112 20.88 22.659 27.043C18.678 27.565 15.6 30.969 15.6 35.09C15.6 37.802 17.798 40 20.51 40H17.5Z" fill="url(#drzCloud)"/>
+  <g fill="#7DD3FC">
+    <circle cx="23" cy="48" r="2.2"/>
+    <circle cx="33" cy="52" r="2.2"/>
+    <circle cx="43" cy="47" r="2.2"/>
+    <circle cx="28" cy="56" r="1.8" fill-opacity="0.7"/>
+  </g>
+</svg>

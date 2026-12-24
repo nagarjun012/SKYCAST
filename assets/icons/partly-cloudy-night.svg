@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="pcnMoon" x1="32" y1="10" x2="52" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#93C5FD"/>
+    </linearGradient>
+    <linearGradient id="pcnCloud" x1="12" y1="26" x2="50" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+  </defs>
+  <path d="M51 27.6C49.7 28.1 48.2 28.4 46.7 28.4C40.8 28.4 36 23.6 36 17.7C36 15.3 36.8 13 38.2 11.2C34.4 13 31.8 16.9 31.8 21.4C31.8 27.6 36.8 32.6 43 32.6C46.5 32.6 49.6 30.9 51.7 28.3C51.5 28 51.2 27.8 51 27.6Z" fill="url(#pcnMoon)"/>
+  <circle cx="52" cy="14" r="1.5" fill="#E0F2FE"/>
+  <path d="M18.5 50H43.5C48.194 50 52 46.194 52 41.5C52 37.043 48.572 33.386 44.205 33.029C42.735 27.269 37.515 23 31.3 23C24.225 23 18.436 28.56 18.025 35.535C13.489 36.135 10 40.008 10 44.7C10 47.627 12.373 50 15.3 50H18.5Z" fill="url(#pcnCloud)"/>
+</svg>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SKYCAST is a live weather dashboard powered by Open-Meteo APIs featuring real-time conditions and a five-day forecast." />
+  <meta name="theme-color" content="#060d1f" />
+  <title>SKYCAST — Live Weather Dashboard</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="theme-default">
+  <!-- Subtle ambient atmospheric glow layers -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb ambient-orb-1"></div>
+    <div class="ambient-orb ambient-orb-2"></div>
+    <div class="ambient-orb ambient-orb-3"></div>
+  </div>
+
+  <div class="app-shell">
+    <!-- A. Header -->
+    <header class="app-header">
+      <div class="brand">
+        <img
+          src="assets/icons/logo.svg"
+          alt="SKYCAST logo"
+          class="brand-logo"
+          width="46"
+          height="46"
+        />
+        <div class="brand-text">
+          <h1 class="brand-name">SKYCAST</h1>
+          <p class="brand-subtitle">Live Weather Dashboard</p>
+        </div>
+      </div>
+
+      <div class="header-meta">
+        <time id="header-date" class="header-date" datetime="">--</time>
+        <span class="unit-badge" aria-label="Temperature unit: Celsius">Celsius (&deg;C)</span>
+      </div>
+    </header>
+
+    <main id="main-content" class="app-main">
+      <!-- B. City Search Section -->
+      <section class="search-section" aria-label="Search for a city">
+        <form id="search-form" class="search-form" novalidate>
+          <label for="city-input" class="sr-only">Enter a city name</label>
+          <div class="search-input-wrap">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="text"
+              id="city-input"
+              name="city"
+              class="search-input"
+              placeholder="Search any city worldwide (e.g., Chennai, London, Tokyo)..."
+              autocomplete="off"
+              autocapitalize="words"
+              spellcheck="false"
+              maxlength="100"
+              aria-describedby="status-message"
+            />
+            <button
+              type="button"
+              id="clear-btn"
+              class="clear-btn"
+              aria-label="Clear search input"
+              hidden
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+              </svg>
+            </button>
+          </div>
+
+          <button type="submit" id="search-btn" class="search-btn" aria-label="Search weather">
+            <span class="btn-spinner" aria-hidden="true"></span>
+            <span class="btn-label">Search</span>
+          </button>
+        </form>
+
+        <div class="quick-cities" aria-label="Quick city examples">
+          <span class="quick-label">Try:</span>
+          <button type="button" class="quick-chip" data-city="Chennai">Chennai</button>
+          <button type="button" class="quick-chip" data-city="Mumbai">Mumbai</button>
+          <button type="button" class="quick-chip" data-city="London">London</button>
+          <button type="button" class="quick-chip" data-city="New York">New York</button>
+          <button type="button" class="quick-chip" data-city="Tokyo">Tokyo</button>
+        </div>
+
+        <!-- Application status & feedback area -->
+        <div
+          id="status-message"
+          class="status-banner"
+          role="status"
+          aria-live="polite"
+          aria-atomic="true"
+          hidden
+        ></div>
+      </section>
+
+      <!-- Welcome / Initial Empty State (shown only before first city loads) -->
+      <section id="welcome-state" class="welcome-card glass-card" aria-label="Welcome">
+        <div class="welcome-icon-wrap" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M3.6 9h16.8"></path>
+            <path d="M3.6 15h16.8"></path>
+            <path d="M11.5 3a17 17 0 0 0 0 18"></path>
+            <path d="M12.5 3a17 17 0 0 1 0 18"></path>
+          </svg>
+        </div>
+        <h2 class="welcome-title">Check live weather anywhere in the world</h2>
+        <p class="welcome-text">
+          Search for a city above to retrieve real-time temperature, atmospheric conditions,
+          and a complete five-day forecast powered directly by Open-Meteo.
+        </p>
+      </section>
+
+      <!-- Dynamic Weather Results (populated exclusively by JavaScript) -->
+      <div id="weather-results" class="weather-results" hidden>
+        <!-- C. Current Weather & D. Additional Weather Metrics -->
+        <section
+          id="current-weather-section"
+          class="current-section"
+          aria-label="Current weather conditions"
+        >
+          <div id="current-weather-card" class="current-card glass-card"></div>
+          <div id="weather-metrics" class="metrics-grid" aria-label="Additional weather details"></div>
+        </section>
+
+        <!-- E. Five-Day Forecast -->
+        <section
+          id="forecast-section"
+          class="forecast-section"
+          aria-labelledby="forecast-heading"
+        >
+          <div class="section-header">
+            <h2 id="forecast-heading" class="section-title">5-Day Forecast</h2>
+            <p id="forecast-subtitle" class="section-subtitle"></p>
+          </div>
+          <div id="forecast-grid" class="forecast-grid"></div>
+        </section>
+      </div>
+    </main>
+
+    <!-- F. Footer -->
+    <footer class="app-footer">
+      <div class="footer-brand">
+        <span class="footer-logo-name">SKYCAST</span>
+        <span class="footer-sep" aria-hidden="true">&middot;</span>
+        <span class="footer-note">
+          Powered by
+          <a
+            href="https://open-meteo.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-link"
+          >Open-Meteo</a>
+        </span>
+      </div>
+      <p class="footer-data-info">
+        Live weather &amp; geocoding data updated directly from Open-Meteo APIs using WMO weather codes.
+      </p>
+      <p class="footer-copy">&copy; <span id="footer-year">2026</span> SKYCAST. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

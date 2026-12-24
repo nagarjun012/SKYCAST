@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="fdrzCloud" x1="12" y1="14" x2="50" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+  </defs>
+  <path d="M17.5 40H45.5C49.642 40 53 36.642 53 32.5C53 28.565 49.969 25.337 46.115 25.025C44.815 19.838 40.123 16 34.53 16C28.25 16 23.112 20.88 22.659 27.043C18.678 27.565 15.6 30.969 15.6 35.09C15.6 37.802 17.798 40 20.51 40H17.5Z" fill="url(#fdrzCloud)"/>
+  <circle cx="23" cy="48" r="2.3" fill="#7DD3FC"/>
+  <path d="M35 45V55M30 50H40" stroke="#BAE6FD" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="46" cy="48" r="2.3" fill="#7DD3FC"/>
+</svg>

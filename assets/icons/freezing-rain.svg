@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="frnCloud" x1="12" y1="12" x2="50" y2="39" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DBEAFE"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+  </defs>
+  <path d="M17.5 39H45.5C49.642 39 53 35.642 53 31.5C53 27.565 49.969 24.337 46.115 24.025C44.815 18.838 40.123 15 34.53 15C28.25 15 23.112 19.88 22.659 26.043C18.678 26.565 15.6 29.969 15.6 34.09C15.6 36.802 17.798 39 20.51 39H17.5Z" fill="url(#frnCloud)"/>
+  <line x1="22" y1="45" x2="18.5" y2="54" stroke="#38BDF8" stroke-width="2.8" stroke-linecap="round"/>
+  <line x1="44" y1="45" x2="40.5" y2="54" stroke="#38BDF8" stroke-width="2.8" stroke-linecap="round"/>
+  <g stroke="#E0F2FE" stroke-width="2" stroke-linecap="round">
+    <line x1="32" y1="44" x2="32" y2="56"/>
+    <line x1="26.8" y1="47" x2="37.2" y2="53"/>
+    <line x1="37.2" y1="47" x2="26.8" y2="53"/>
+  </g>
+</svg>

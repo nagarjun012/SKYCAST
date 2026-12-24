@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="tsCloud" x1="12" y1="12" x2="52" y2="39" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="tsBolt" x1="28" y1="34" x2="36" y2="57" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <path d="M17.5 39H45.5C49.642 39 53 35.642 53 31.5C53 27.565 49.969 24.337 46.115 24.025C44.815 18.838 40.123 15 34.53 15C28.25 15 23.112 19.88 22.659 26.043C18.678 26.565 15.6 29.969 15.6 34.09C15.6 36.802 17.798 39 20.51 39H17.5Z" fill="url(#tsCloud)"/>
+  <path d="M34.5 34L25.5 46H32L29.5 57L39.5 43H32.8L34.5 34Z" fill="url(#tsBolt)"/>
+</svg>

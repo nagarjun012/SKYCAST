@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="fogCloud" x1="12" y1="16" x2="50" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+  </defs>
+  <path d="M17.5 38H45.5C49.642 38 53 34.642 53 30.5C53 26.565 49.969 23.337 46.115 23.025C44.815 17.838 40.123 14 34.53 14C28.25 14 23.112 18.88 22.659 25.043C18.678 25.565 15.6 28.969 15.6 33.09C15.6 35.802 17.798 38 20.51 38H17.5Z" fill="url(#fogCloud)"/>
+  <g stroke="#CBD5E1" stroke-width="3.2" stroke-linecap="round">
+    <line x1="12" y1="45" x2="48" y2="45" stroke-opacity="0.85"/>
+    <line x1="18" y1="52" x2="52" y2="52" stroke-opacity="0.6"/>
+  </g>
+</svg>
